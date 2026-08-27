@@ -1,0 +1,4 @@
+interface:
+  display_name: "BMDS Memory"
+  short_description: "Memória externa BMDS para qualquer projeto"
+  default_prompt: "Use $bmds-memory para consultar ou atualizar a memória BMDS deste projeto."
